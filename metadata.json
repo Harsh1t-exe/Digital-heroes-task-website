@@ -1,0 +1,6 @@
+{
+  "name": "Page Pulse - Production URL Audit & Scaled Architecture",
+  "description": "Production-grade Page Pulse URL audit service with caching, rate limiting, structured logging, test suite, CI workflow, and Task B scaled architecture design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
